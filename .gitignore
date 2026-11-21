@@ -40,3 +40,7 @@ $RECYCLE.BIN/
 .idea/
 *.swp
 *.swo
+
+models/
+data/
+*.nosync/
